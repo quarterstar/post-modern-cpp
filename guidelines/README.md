@@ -4,7 +4,12 @@ This section documents the components of the guidelines this specification offer
 
 ## Table of Contents
 
-- [Object-Oriented Programming](object-oriented-programming)
+- [Basics](#basics)
+- [Object-Oriented Programming](#object-oriented-programming)
+
+## Basics
+
+- [Constants](./basics/constants.cpp)
 
 ## Object-Oriented Programming
 
