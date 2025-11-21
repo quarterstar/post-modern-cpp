@@ -1,6 +1,6 @@
 # Post-Modern C++ (pmcpp)
 
-This is a guideline, infrastructure setup, and specification for C++ projects provides a modern, secure, and strict use of the language and build configuration to enhance your development experience. We emphasize compile-time over runtime checking, troubleshooting errors instead of bugs, invariants, clean code, use of modern C++ features, and modern programming paradigms. Everything listed here is under active research and subject to change as new standards for the language arrive.
+This is a guideline, infrastructure setup, and specification for C++ projects that provides a modern, secure, and strict template for the language and build configuration to enhance your development experience. We emphasize compile-time over runtime checking, troubleshooting errors instead of bugs, invariants, clean code, use of modern C++ features, and modern programming paradigms. Everything listed here is under active research and subject to change as new standards for the language arrive.
 
 The guidelines can be used for any C++ project, part or whole, whereas the infrastructure setup is a curated set of tools that work together very nicely and we strongly recommend using.
 
